@@ -1,0 +1,6 @@
+opencv-python
+pyserial
+
+# Raspberry Pi OS packages/hardware libraries installed separately:
+# picamera2
+# fusion_hat
